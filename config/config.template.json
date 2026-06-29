@@ -1,0 +1,10 @@
+{
+    "url": "https://example.com/",
+    "username": "YOUR_USERNAME",
+    "password": "YOUR_PASSWORD",
+    "headless": false,
+    "from_date": "01/01/2026",
+    "to_date": "31/01/2026",
+    "request_id": "REQUEST_ID",
+    "download_path": "C:\\Downloads"
+}

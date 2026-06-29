@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+myvenv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Screenshots
+screenshots/
+*.png
+*.jpg
+
+# Reports
+reports/
+htmlcov/
+.pytest_cache/
+
+# Downloads
+downloads/
+*.pdf
+*.xlsx
+
+# Local Configuration
+config/config.json
+
+# OS Files
+Thumbs.db
+.DS_Store
